@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <button id="theme-toggle" class="theme-toggle" title="Toggle theme">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <div class="container">
+        <!-- Greeting Module -->
+        <section class="greeting-section">
+            <div id="greeting-text" class="greeting-text"></div>
+            <div class="name-input-container">
+                <input 
+                    type="text" 
+                    id="name-input" 
+                    class="name-input" 
+                    placeholder="Enter your name..."
+                    maxlength="30"
+                >
+            </div>
+            <div id="date-display" class="date-display"></div>
+            <div id="time-display" class="time-display"></div>
+        </section>
+
+        <!-- Focus Timer Module -->
+        <section class="timer-section">
+            <h2>Focus Timer</h2>
+            <div id="timer-display" class="timer-display">25:00</div>
+            <div class="timer-controls">
+                <button id="timer-start" class="btn btn-primary">Start</button>
+                <button id="timer-stop" class="btn btn-secondary">Stop</button>
+                <button id="timer-reset" class="btn btn-secondary">Reset</button>
+            </div>
+        </section>
+
+        <!-- To-Do List Module -->
+        <section class="todo-section">
+            <h2>To-Do List</h2>
+            <form id="todo-form" class="todo-form">
+                <input 
+                    type="text" 
+                    id="todo-input" 
+                    class="todo-input" 
+                    placeholder="Add a new task..." 
+                    maxlength="200"
+                >
+                <button type="submit" class="btn btn-primary">Add</button>
+            </form>
+            <div id="todo-error" class="error-message"></div>
+            <ul id="todo-list" class="todo-list"></ul>
+        </section>
+
+        <!-- Quick Links Module -->
+        <section class="links-section">
+            <h2>Quick Links</h2>
+            <form id="link-form" class="link-form">
+                <input 
+                    type="text" 
+                    id="link-name" 
+                    class="link-input" 
+                    placeholder="Link name" 
+                    maxlength="50"
+                >
+                <input 
+                    type="text" 
+                    id="link-url" 
+                    class="link-input" 
+                    placeholder="https://example.com"
+                >
+                <button type="submit" class="btn btn-primary">Add Link</button>
+            </form>
+            <div id="link-error" class="error-message"></div>
+            <div id="links-container" class="links-container"></div>
+        </section>
+
+        <!-- Storage Warning Banner -->
+        <div id="storage-warning" class="warning-banner hidden"></div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
